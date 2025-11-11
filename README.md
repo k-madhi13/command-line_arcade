@@ -1,14 +1,8 @@
 # COMMAN-LINE ARCADE
 
-## Video Demo: https://youtu.be/Z7uSeYQw9O4
-
-## Description:
-
-### Introduction:
+## Introduction:
 
 Welcome to **COMMAND-LINE ARCADE**, classic arcade experience brought to your terminals! This is C-implementation of timeless game **MINESWEEPER**, designed to run directly in a command line interface. The application provides an engaging and functional version of popular puzzle game, complete with structured menu, dynamic game board, and essential features like best score and time tracking and flagging. The entire program is contained of multiple modular C files and header files ensuring speration between menu, game logic, and utility functions for display formatting.
-
-### Explanation:
 
 This project focuses on being modular and easy to maintain. It’s neatly organized into multiple C source files with matching headers, each handling its own piece of functionality. The menu system, game logic, and utility functions for display and user interaction are all separated, making the code easier to understand, expand, and debug. This structure allows anyone to jump in, tweak the game, or add new features without getting lost in a single monolithic file.
 
